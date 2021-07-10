@@ -1,6 +1,14 @@
 Privacy Policy
 
-No personal information will be collected when you are using this app.
+What information do we collect?
+
+When ordering or registering on our site, as appropriate, you may be asked to enter your name or other details to help you with your experience.
+
+We also collect anonymous game performance information, such as how long it takes users to play games, or how many correct / incorrect answers they get. This information helps us fine-tune our game design process.
+
+Do we disclose any information to outside parties?
+
+We do not sell, trade, or otherwise transfer to outside parties any personally identifiable information. ASD123’s ongoing development has a vital research component. Analyzed data may be published in research journal papers or conference proceedings. All published data is completely anonymous such that no individual may be directly or indirectly identified.
 
 Enforcement
 
